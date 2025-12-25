@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #364f6b;
+}
+
+/* Header */
+header {
+    background-color: #364f6b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigasi */
+nav {
+    background-color: #1c5db6;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    display: block;
+}
+
+nav ul li a:hover {
+    background-color: #163f82;
+}
+
+/* Konten */
+.content {
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+/* Beranda */
+.content-1 {
+    padding: 20px;
+    text-align: left;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+/* Profil */
+.content-2 {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* Jurusan */
+.content-3 {
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* Berita */
+.content-4 {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #2c7be5;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.content-5 {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    background-color: #2c7be5;
+}
